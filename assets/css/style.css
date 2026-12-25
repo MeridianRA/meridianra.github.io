@@ -4,8 +4,8 @@
   --muted: #5b5b5b;
   --primary: #2563eb;
   --hr: rgba(209, 213, 219, 0.5);
-  --font-body: "Noto Serif", Georgia, "Times New Roman", serif;
   --font-header: "Google Sans Flex", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font-body: var(--font-header);
 }
 
 *,
@@ -16,6 +16,13 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 body {
